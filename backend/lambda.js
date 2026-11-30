@@ -1,5 +1,5 @@
-import * as dotenv from "dotenv";
-dotenv.config();
+// 다른 import보다 먼저 .env를 읽어야 한다. (app.js가 불러오는 순간 JWT_SECRET을 확인함)
+import "dotenv/config";
 
 import mongoose from "mongoose";
 import serverlessExpress from "@vendia/serverless-express";

@@ -102,6 +102,11 @@
 
 ## ▶ 실행 방법
 
+### 환경변수
+`backend/.env.example`과 `frontend/.env.example`을 각 폴더의 `.env`로 복사한 뒤 값을 채웁니다. `.env`는 커밋하지 않습니다.
+
+백엔드는 `JWT_SECRET`이 없거나 예전 기본값이면 시작되지 않습니다. AWS Lambda에서는 **배포하기 전에** 환경변수에 `JWT_SECRET`을 설정하세요. 값을 바꾸면 기존 로그인이 모두 풀립니다.
+
 ### Backend
 ```bash
 cd backend

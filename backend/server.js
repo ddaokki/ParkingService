@@ -1,11 +1,10 @@
 // backend/server.js
 // Local development entrypoint (not used by AWS Lambda)
-import dotenv from "dotenv";
+// 다른 import보다 먼저 .env를 읽어야 한다. (app.js가 불러오는 순간 JWT_SECRET을 확인함)
+import "dotenv/config";
 import mongoose from "mongoose";
 import app from "./app.js";
 import startScheduler from "./utils/scheduler.js";
-
-dotenv.config();
 
 const PORT = process.env.PORT || 8080;
 

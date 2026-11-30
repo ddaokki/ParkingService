@@ -1,7 +1,7 @@
 // backend/middlewares/authMiddleware.js
 import jwt from 'jsonwebtoken';
+import { JWT_SECRET } from '../config/jwtSecret.js';
 
-const JWT_SECRET = process.env.JWT_SECRET || 'change_me_in_production';
 
 // 보호가 필요한 라우트에서 쓰는 미들웨어
 export const verifyToken = (req, res, next) => {

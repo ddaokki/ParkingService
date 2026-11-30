@@ -4,8 +4,8 @@ import * as favoriteService from '../services/favoriteService.js';
 import * as reviewService from '../services/reviewService.js';
 import User from '../models/user.js';
 import jwt from 'jsonwebtoken';
+import { JWT_SECRET } from '../config/jwtSecret.js';
 
-const JWT_SECRET = process.env.JWT_SECRET || 'change_me_in_production';
 const JWT_EXPIRES_IN = '7d';
 
 // 공통 토큰 생성 함수
